@@ -1,413 +1,235 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teaching | Juraj Bodik</title>
+  <meta name="description" content="Juraj Bodik’s statistics courses at Stanford University and teaching at HEC Lausanne.">
+  <link rel="icon" type="image/png" href="favicon.png">
 
-<meta charset="utf-8" />
-<meta name="generator" content="pandoc" />
-<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+  <!-- Basic layout for viewing this file outside the website. -->
+  <style>
+    body { margin: 0; color: #333; font: 14px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    a { color: #337ab7; text-decoration: none; }
+    a:hover, a:focus { text-decoration: underline; }
+    .navbar { background: #f8f8f8; border-bottom: 1px solid #e7e7e7; }
+    .navbar > .container { max-width: 1170px; margin: auto; padding: 0 15px; }
+    .navbar-header, .navbar-collapse { display: inline-block; vertical-align: middle; }
+    .navbar-brand { display: inline-block; padding: 12px 15px 12px 0; font-size: 18px; }
+    .navbar-toggle {
+      display: none;
+      float: right;
+      padding: 9px 10px;
+      margin: 8px 0;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      background: transparent;
+      cursor: pointer;
+    }
+    .navbar-toggle .icon-bar { display: block; width: 22px; height: 2px; background-color: #777; }
+    .navbar-toggle .icon-bar + .icon-bar { margin-top: 4px; }
+    .navbar-nav { display: flex; flex-wrap: wrap; padding: 0; margin: 0; list-style: none; }
+    .navbar-nav a { display: block; padding: 12px; }
+    .navbar-nav .active a { background: #e7e7e7; }
+  </style>
 
-
-
-
-<title>Teaching</title>
-
-<link rel="icon" type="image/png" href="favicon.png" />
-<script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
-<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<link href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
-<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
-<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
-<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
-<style>h1 {font-size: 34px;}
-       h1.title {font-size: 38px;}
-       h2 {font-size: 30px;}
-       h3 {font-size: 24px;}
-       h4 {font-size: 18px;}
-       h5 {font-size: 16px;}
-       h6 {font-size: 12px;}
-       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
-       pre:not([class]) { background-color: white }</style>
-<script src="site_libs/navigation-1.1/tabsets.js"></script>
-<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
-<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
-
-<style type="text/css">
-  code{white-space: pre-wrap;}
-  span.smallcaps{font-variant: small-caps;}
-  span.underline{text-decoration: underline;}
-  div.column{display: inline-block; vertical-align: top; width: 50%;}
-  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-  ul.task-list{list-style: none;}
+  <!-- Use the site's existing Bootstrap theme and custom styles when installed in docs/. -->
+  <link rel="stylesheet" href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    [hidden] { display: none !important; }
+    .main-container {
+      box-sizing: border-box;
+      max-width: 940px;
+      margin: 0 auto;
+      padding: 0 15px 40px;
+      overflow-wrap: break-word;
+    }
+    h1.title {
+      margin: 0 0 20px;
+      font-size: 38px;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    h2 { margin: 28px 0 10px; font-size: 30px; font-weight: 400; }
+    h3 { margin: 20px 0 6px; font-size: 24px; font-weight: 400; line-height: 1.25; }
+    p { margin: 0 0 10px; }
+    [id] { scroll-margin-top: 70px; }
+    .cross-listing { margin-top: -4px; line-height: 1.45; }
+    .cross-listing small { color: #555; font-size: 0.9em; }
+    .section li { margin-bottom: 4px; }
+    @media (max-width: 767px) {
+      .section ul { padding-left: 24px; }
+      h1.title { font-size: 34px; }
+      h2 { font-size: 26px; }
+      h3 { font-size: 21px; }
+      .navbar-header { display: block; }
+      .navbar-nav { display: block; }
+      .navbar-toggle { display: block; }
+      .navbar-collapse.collapse:not(.in) { display: none; }
+      .navbar-collapse.in { display: block; }
+    }
+    @media print {
+      .navbar { display: none !important; }
+      body { padding-top: 0 !important; }
+    }
+  </style>
+  <noscript>
+    <style>
+      .navbar-toggle { display: none; }
+      .navbar-collapse.collapse { display: block !important; }
+      .navbar-fixed-top { position: static; }
     </style>
-
-<style type="text/css">code{white-space: pre;}</style>
-<script type="text/javascript">
-if (window.hljs) {
-  hljs.configure({languages: []});
-  hljs.initHighlightingOnLoad();
-  if (document.readyState && document.readyState === "complete") {
-    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
-  }
-}
-</script>
-
-
-
-
-
-
-
-
-
-<style type = "text/css">
-.main-container {
-  max-width: 940px;
-  margin-left: auto;
-  margin-right: auto;
-}
-img {
-  max-width:100%;
-}
-.tabbed-pane {
-  padding-top: 12px;
-}
-.html-widget {
-  margin-bottom: 20px;
-}
-button.code-folding-btn:focus {
-  outline: none;
-}
-summary {
-  display: list-item;
-}
-details > summary > p:only-child {
-  display: inline;
-}
-pre code {
-  padding: 0;
-}
-</style>
-
-
-<style type="text/css">
-.dropdown-submenu {
-  position: relative;
-}
-.dropdown-submenu>.dropdown-menu {
-  top: 0;
-  left: 100%;
-  margin-top: -6px;
-  margin-left: -1px;
-  border-radius: 0 6px 6px 6px;
-}
-.dropdown-submenu:hover>.dropdown-menu {
-  display: block;
-}
-.dropdown-submenu>a:after {
-  display: block;
-  content: " ";
-  float: right;
-  width: 0;
-  height: 0;
-  border-color: transparent;
-  border-style: solid;
-  border-width: 5px 0 5px 5px;
-  border-left-color: #cccccc;
-  margin-top: 5px;
-  margin-right: -10px;
-}
-.dropdown-submenu:hover>a:after {
-  border-left-color: #adb5bd;
-}
-.dropdown-submenu.pull-left {
-  float: none;
-}
-.dropdown-submenu.pull-left>.dropdown-menu {
-  left: -100%;
-  margin-left: 10px;
-  border-radius: 6px 0 6px 6px;
-}
-</style>
-
-<script type="text/javascript">
-// manage active state of menu based on current page
-$(document).ready(function () {
-  // active menu anchor
-  href = window.location.pathname
-  href = href.substr(href.lastIndexOf('/') + 1)
-  if (href === "")
-    href = "index.html";
-  var menuAnchor = $('a[href="' + href + '"]');
-
-  // mark the anchor link active (and if it's in a dropdown, also mark that active)
-  var dropdown = menuAnchor.closest('li.dropdown');
-  if (window.bootstrap) { // Bootstrap 4+
-    menuAnchor.addClass('active');
-    dropdown.find('> .dropdown-toggle').addClass('active');
-  } else { // Bootstrap 3
-    menuAnchor.parent().addClass('active');
-    dropdown.addClass('active');
-  }
-
-  // Navbar adjustments
-  var navHeight = $(".navbar").first().height() + 15;
-  var style = document.createElement('style');
-  var pt = "padding-top: " + navHeight + "px; ";
-  var mt = "margin-top: -" + navHeight + "px; ";
-  var css = "";
-  // offset scroll position for anchor links (for fixed navbar)
-  for (var i = 1; i <= 6; i++) {
-    css += ".section h" + i + "{ " + pt + mt + "}\n";
-  }
-  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
-  document.head.appendChild(style);
-});
-</script>
-
-<!-- tabsets -->
-
-<style type="text/css">
-.tabset-dropdown > .nav-tabs {
-  display: inline-table;
-  max-height: 500px;
-  min-height: 44px;
-  overflow-y: auto;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-}
-
-.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
-  content: "\e259";
-  font-family: 'Glyphicons Halflings';
-  display: inline-block;
-  padding: 10px;
-  border-right: 1px solid #ddd;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
-  content: "\e258";
-  font-family: 'Glyphicons Halflings';
-  border: none;
-}
-
-.tabset-dropdown > .nav-tabs > li.active {
-  display: block;
-}
-
-.tabset-dropdown > .nav-tabs > li > a,
-.tabset-dropdown > .nav-tabs > li > a:focus,
-.tabset-dropdown > .nav-tabs > li > a:hover {
-  border: none;
-  display: inline-block;
-  border-radius: 4px;
-  background-color: transparent;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
-  display: block;
-  float: none;
-}
-
-.tabset-dropdown > .nav-tabs > li {
-  display: none;
-}
-</style>
-
-<!-- code folding -->
-
-
-
-
+  </noscript>
 </head>
-
 <body>
-
-
-<div class="container-fluid main-container">
-
-
-
-
-<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
-  <div class="container">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-      </button>
-      <a class="navbar-brand" href="index.html">Juraj Bodik</a>
+  <nav class="navbar navbar-default navbar-fixed-top" aria-label="Main navigation">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" aria-controls="navbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">Juraj Bodik</a>
+      </div>
+      <div id="navbar" class="navbar-collapse collapse">
+        <ul class="nav navbar-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Publications</a></li>
+          <li class="active"><a href="teaching.html" aria-current="page">Teaching</a></li>
+          <li><a href="CV.pdf">CV</a></li>
+        </ul>
+      </div>
     </div>
-    <div id="navbar" class="navbar-collapse collapse">
-      <ul class="nav navbar-nav">
+  </nav>
+
+  <main class="container-fluid main-container">
+    <div id="header">
+      <h1 class="title toc-ignore">Teaching</h1>
+    </div>
+
+    <section id="stanford-university" class="section level2">
+      <h2>Stanford University</h2>
+      <p>I teach in the <a href="https://statistics.stanford.edu/">Department of Statistics</a>.</p>
+
+     <h3 id="stats-207">
+  <a href="https://bulletin.stanford.edu/courses/stats-207">
+    STATS 207: Time Series Analysis
+  </a>
+</h3>
+<p><strong>Instructor, Winter 2027</strong></p>
+
+<h3 id="stats-307">
+  <a href="https://bulletin.stanford.edu/courses/stats-307">
+    STATS 307: Time Series Analysis
+  </a>
+</h3>
+<p><strong>Instructor, Winter 2027</strong></p>
+
+<p class="cross-listing">
+  <small><em>STATS 207 and STATS 307 are cross-listed and taught jointly.</em></small>
+</p>
+
+<p>All course materials are available exclusively on Canvas to enrolled students.</p>
+
+      <h3 id="stats-203">
+        <a href="https://bulletin.stanford.edu/courses/stats-203">STATS 203: Regression Models and Analysis of Variance</a>
+      </h3>
+      <p><strong>Instructor, Autumn 2026</strong></p>
+      <p>Course materials are available to enrolled Stanford students through Canvas.</p>
+    </section>
+
+    <section id="university-of-lausanne" class="section level2">
+      <h2>University of Lausanne</h2>
+
+      <p>
+        Before joining Stanford, I taught at
+        <a href="https://www.unil.ch/hec/en/home.html">HEC Lausanne</a>.
+        I served as a lead teaching assistant for more than
+        ten master's-level courses, primarily in statistics, forecasting,
+        optimization, and risk analytics. My teaching included tutorials, exercise
+        sessions, exam preparation, and the design and supervision of applied
+        student projects.
+      </p>
+
+      <h3>Courses</h3>
+      <ul>
         <li>
-  <a href="index.html">Home</a>
-</li>
-<li>
-  <a href="about.html">Publications</a>
-</li>
-<li>
-  <a href="teaching.html">Teaching</a>
-</li>
-<li>
-  <a href="CV.pdf">CV</a>
-</li>
-      </ul>
-      <ul class="nav navbar-nav navbar-right">
-        
-      </ul>
-    </div><!--/.nav-collapse -->
-  </div><!--/.container -->
-</div><!--/.navbar -->
-
-<div id="header">
-
-
-
-<h1 class="title toc-ignore">Teaching</h1>
-
-</div>
-
-<div id="stanford-university" class="section level2">
-
-<p>
-I am currently teaching in the
-<a href="https://statistics.stanford.edu/">Department of Statistics at Stanford University</a>.
-</p>
-
-<h3>STATS 203: Regression Models and Analysis of Variance</h3>
-
-<p>
-<strong>Instructor, Autumn 2026</strong>
-</p>
-
-<p>
-Course materials are available to enrolled Stanford students through Canvas.
-</p>
-
-</div>
-
-
-<div id="university-of-lausanne" class="section level2">
-<h2>University of Lausanne</h2>
-
-<p>
-Before joining Stanford, I taught at
-<a href="https://www.unil.ch/hec/en/home.html">HEC Lausanne</a>.
-I served as a lead teaching assistant for more than
-ten master's-level courses, primarily in statistics, forecasting,
-optimization, and risk analytics. My teaching included tutorials, exercise
-sessions, exam preparation, and the design and supervision of applied
-student projects.
-</p>
-
-<h3>Courses</h3>
-
-<ul>
-  <li>
-    <strong>Fall 2025:</strong> 
+          <strong>Fall 2025:</strong>
           <a href="https://www.unil.ch/hec/home/menuinst/etudes/cours.html?url=/web/syllabus/permalink/M0094">Risk Analytics</a>
-  </li>
+        </li>
+        <li>
+          <strong>Spring 2025:</strong>
+          <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting II</a>
+        </li>
+        <li>
+          <strong>Spring 2025:</strong>
+          <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting I</a>
+        </li>
+        <li>
+          <strong>Fall 2024:</strong>
+          <a href="https://www.unil.ch/hec/home/menuinst/etudes/cours.html?url=/web/syllabus/permalink/M0094">Risk Analytics</a>
+        </li>
+        <li>
+          <strong>Spring 2024:</strong>
+          <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting II</a>
+        </li>
+        <li>
+          <strong>Spring 2024:</strong>
+          <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting I</a>
+        </li>
+        <li>
+          <strong>Fall 2023:</strong>
+          <a href="https://www.unil.ch/hec/home/menuinst/etudes/cours.html?url=/web/syllabus/permalink/M0094">Optimization</a>
+        </li>
+        <li>
+          <strong>Spring 2023:</strong>
+          <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting II</a>
+        </li>
+        <li>
+          <strong>Spring 2023:</strong>
+          <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting I</a>
+        </li>
+        <li>
+          <strong>Fall 2022:</strong>
+          <a href="https://www.unil.ch/hec/home/menuinst/etudes/cours.html?url=/web/syllabus/permalink/M0094">Optimization</a>
+        </li>
+        <li>
+          <strong>Spring 2022:</strong>
+          <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting II</a>
+        </li>
+        <li>
+          <strong>Fall 2021:</strong>
+          <a href="https://www.unil.ch/hec/home/menuinst/etudes/cours.html?url=/web/syllabus/permalink/M0094">Optimization</a>
+        </li>
+      </ul>
+    </section>
+  </main>
 
-  <li>
-    <strong>Spring 2025:</strong>
-    <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting II</a>
-  </li>
+  <script>
+    // Keep the fixed navigation clear of the page title on smaller screens.
+    const navigation = document.querySelector('.navbar');
+    const menuButton = navigation.querySelector('.navbar-toggle');
+    const menu = document.getElementById('navbar');
 
-  <li>
-    <strong>Spring 2025:</strong>
-    <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting I</a>
-  </li>
+    function updateTopSpacing() {
+      const fixed = getComputedStyle(navigation).position === 'fixed';
+      const height = fixed ? navigation.offsetHeight : 0;
+      document.body.style.paddingTop = (height + 15) + 'px';
+    }
 
-  <li>
-    <strong>Fall 2024:</strong>
-    <a href="https://www.unil.ch/hec/home/menuinst/etudes/cours.html?url=/web/syllabus/permalink/M0094">Risk Analytics</a>
-  </li>
+    menuButton.addEventListener('click', () => {
+      const expanded = menu.classList.toggle('in');
+      menuButton.classList.toggle('collapsed', !expanded);
+      menuButton.setAttribute('aria-expanded', String(expanded));
+      updateTopSpacing();
+    });
 
-  <li>
-    <strong>Spring 2024:</strong>
-    <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting II</a>
-  </li>
-
-  <li>
-    <strong>Spring 2024:</strong>
-    <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting I</a>
-  </li>
-
-  <li>
-    <strong>Fall 2023:</strong>
-    <a href="https://www.unil.ch/hec/home/menuinst/etudes/cours.html?url=/web/syllabus/permalink/M0094">Optimization</a>
-  </li>
-
-  <li>
-    <strong>Spring 2023:</strong>
-    <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting II</a>
-  </li>
-
-  <li>
-    <strong>Spring 2023:</strong>
-    <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting I</a>
-  </li>
-
-  <li>
-    <strong>Fall 2022:</strong>
-    <a href="https://www.unil.ch/hec/home/menuinst/etudes/cours.html?url=/web/syllabus/permalink/M0094">Optimization</a>
-  </li>
-
-  <li>
-    <strong>Spring 2022:</strong>
-    <a href="https://hecnet.unil.ch/indexMRN.php?QS=/syllabus/descriptif/2496">Forecasting II</a>
-  </li>
-
-  <li>
-    <strong>Fall 2021:</strong>
-    <a href="https://www.unil.ch/hec/home/menuinst/etudes/cours.html?url=/web/syllabus/permalink/M0094">Optimization</a>
-  </li>
-</ul>
-
-</div>
-<script>
-
-// add bootstrap table styles to pandoc tables
-function bootstrapStylePandocTables() {
-  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
-}
-$(document).ready(function () {
-  bootstrapStylePandocTables();
-});
-
-
-</script>
-
-<!-- tabsets -->
-
-<script>
-$(document).ready(function () {
-  window.buildTabsets("TOC");
-});
-
-$(document).ready(function () {
-  $('.tabset-dropdown > .nav-tabs > li').click(function () {
-    $(this).parent().toggleClass('nav-tabs-open');
-  });
-});
-</script>
-
-<!-- code folding -->
-
-
-<!-- dynamically load mathjax for compatibility with self-contained -->
-<script>
-  (function () {
-    var script = document.createElement("script");
-    script.type = "text/javascript";
-    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
-    document.getElementsByTagName("head")[0].appendChild(script);
-  })();
-</script>
-
+    updateTopSpacing();
+    window.addEventListener('resize', updateTopSpacing);
+    window.addEventListener('load', updateTopSpacing);
+  </script>
 </body>
 </html>
